@@ -1,0 +1,5 @@
+{
+  "name": "NewsClipper AI",
+  "description": "Upload PDF news clippings and automatically convert them into a consolidated, clean digital news article format using Gemini AI.",
+  "requestFramePermissions": []
+}
